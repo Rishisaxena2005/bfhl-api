@@ -23,7 +23,7 @@ import java.util.List;
 public class BfhlServiceImpl implements BfhlService {
 
     // ── Hardcoded user details (update before submission) ──────────────────────
-    private static final String FULL_NAME = "Rishi_Saxena";
+    private static final String FULL_NAME = "rishi_saxena";
     private static final String DOB       = "05032005";          // ddmmyyyy
     private static final String EMAIL     = "rishisaxena2005@gmail.com";
     private static final String ROLL_NO   = "23070122181";
